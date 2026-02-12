@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>only For you  My Babyy ❤️</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+  <source src="Elliot James Reay - I Think They Call This Love (Official Music Video) - (64 Kbps).mp3" type="audio/mpeg">
+</audio>
+
+<!-- BACKGROUND ANIMATIONS -->
+<div class="hearts"></div>
+<div class="sparkle-layer"></div>
+<div class="rose-petals"></div>
+
+<!-- HOME SECTION -->
+<section class="section active" id="home">
+  <h1 class="glow">Hey Babyy ❤️</h1>
+  <p>Baby boo boo… I made this only for you 😘</p>
+  <button onclick="startExperience()">Start Our Love Story 💌</button>
+</section>
+
+<!-- QUESTIONS SECTION -->
+<section class="section" id="questions">
+  <h2 class="glow">Answer My Babyy 😘</h2>
+  <div class="question" id="q1">
+    <p>1. Who owns your heart forever, babyy? 💖</p>
+    <button onclick="nextQuestion(2)">Youuu 😘</button>
+    <button onclick="wrongAnswer()">Someone else 😭</button>
+  </div>
+  <div class="question" id="q2">
+    <p>2. Who calls you baby boo boo every day? 🥰</p>
+    <button onclick="nextQuestion(3)">sanu ❤️</button>
+    <button onclick="wrongAnswer()">Nobody 😢</button>
+  </div>
+  <div class="question" id="q3">
+    <p>3. Do you miss me when I’m not with you?? 😏</p>
+    <button onclick="nextQuestion(4)">Yes, every moment ❤️ 😘</button>
+    <button onclick="wrongAnswer()">No 😭</button>
+  </div>
+  <div class="question" id="q4">
+    <p>4. Who is my forever love, baby boo boo? 💖</p>
+    <button onclick="nextQuestion(5)">sanuuuuu 😍</button>
+    <button onclick="wrongAnswer()">No one 😢</button>
+  </div>
+  <div class="question" id="q5">
+    <p>5. Who holds my heart, babyy? 💕</p>
+    <button onclick="nextQuestion(6)">My Love ❤️</button>
+    <button onclick="wrongAnswer()">Someone else 😭</button>
+  </div>
+  <div class="question" id="q6">
+    <p>6. Who is my everything, baby boo boo? 💖</p>
+    <button onclick="goToGallery()">Youuu 😘</button>
+    <button onclick="wrongAnswer()">No one 😢</button>
+  </div>
+  <div class="question" id="q6">
+    <p>7. Will you stay with me no matter what? 💖</p>
+    <button onclick="goToGallery()">yessss 😘</button>
+    <button onclick="wrongAnswer()">Nooo  😢</button>
+  </div>
+  <div class="question" id="q8">
+    <p>8.Am I special to you? 💖</p>
+    <button onclick="goToGallery()">yessss 😘</button>
+    <button onclick="wrongAnswer()">Nooo  😢</button>
+  </div><div class="question" id="q9">
+    <p>9. Will you stay with me no matter what? 💖</p>
+    <button onclick="goToGallery()">yessss 😘</button>
+    <button onclick="wrongAnswer()">Nooo  😢</button>
+  </div><div class="question" id="q10">
+    <p>10. Am I your problem or your happiness? 💖</p>
+    <button onclick="goToGallery()">yessss 😘</button>
+    <button onclick="wrongAnswer()">Nooo  😢</button>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <h2 class="glow">Our Beautiful Memories 📸</h2>
+  <div class="gallery">
+
+    <!-- Add all your images -->
+    <img src="WhatsApp Image 2026-02-12 at 9.15.05 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.15.06 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.15.15 PM (1).jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.15.15 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.15.16 PM (1).jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.15.16 PM (2).jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.15.16 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.15.17 PM.jpeg">
+
+    <img src="WhatsApp Image 2026-02-12 at 9.43.41 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.40 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.40 PM (2).jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.40 PM (1).jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.39 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.39 PM (1).jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.33 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.33 PM (1).jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.32 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.29 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.29 PM (1).jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.28 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.27 PM.jpeg">
+    <img src="WhatsApp Image 2026-02-12 at 9.43.26 PM.jpeg">
+
+  </div>
+
+  <div class="valentine-question">
+    <h2 class="glow">Will u be my Valentine? 💖</h2>
+    <button onclick="goToGift()">Yessss 😍</button>
+    <button onclick="alert('Ayyyyyyy i am your Valentine😘 Try again my panda babyy🐼🐼🐼🐼!')">Nooo 😢</button>
+  </div>
+</section>
+
+<!-- GIFT -->
+<section class="section" id="gift">
+  <h2 class="glow">Click The Beautiful Gift Babyyy 🎁</h2>
+  <div class="gift-box" onclick="startCountdown()"></div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="section" id="countdown">
+  <div id="number">3</div>
+</section>
+
+<!-- FINAL SURPRISE -->
+<section class="section final-screen" id="final">
+  <div class="ring-animation">💍</div>
+  <div class="final-message">
+    💖 I LOVE YOU BABYYY ❤️<br>
+    MY FOREVER BABY BOO BOO 
+    
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br><br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+    Hey baby 💌<br>
+
+I just wanted to tell you how much you mean to me… sometimes I don’t say it enough. You’re not just my boyfriend, you’re my comfort, my happiness, and my favorite person in the whole world.
+
+Baby boo, whenever I talk with you, my mood changes instantly. Even on bad days, just one message from you makes me feel calm and safe. I don’t know how you do it, but you make my heart feel so full.
+
+Chuti patuya, you’re the one who listens to my nonsense, my drama, my silly stories… and still stays. That means everything to me. I feel lucky to have someone like you who understands me and loves me the way you do.
+
+Ala bole, I love the way you care about me, protect me, and make me smile without even trying. With you, I can be my real self… no pretending, no fear.
+
+Honey darling, I don’t know what the future holds, but I know one thing for sure — I want you in it. I want your love, your hugs, your laugh, and your presence in my life for a long time.
+
+I love you more than I can explain… and I’m so grateful you’re mine 🤍
+Always yours.💕
+  </div>
+</section>
+
+<script>
+function startExperience(){
+  document.getElementById("music").play();
+  switchSection("questions");
+}
+
+function nextQuestion(num){
+  document.querySelectorAll(".question").forEach(q=>q.style.display="none");
+  if(document.getElementById("q"+num)) document.getElementById("q"+num).style.display="block";
+}
+
+function wrongAnswer(){
+  alert("Ayyyyyyy Ala gediyaaa😡😡😡😭😭😭🐷🐷 😘 Try again my panda babyy🐼🐼🐼🐼!");
+}
+
+function goToGallery(){
+  switchSection("gallery");
+}
+
+function goToGift(){
+  switchSection("gift");
+}
+
+function startCountdown(){
+  switchSection("countdown");
+  let num=3;
+  let display=document.getElementById("number");
+  display.innerText=num;
+  let interval=setInterval(()=>{
+    num--;
+    if(num>0){
+      display.innerText=num;
+    }else{
+      clearInterval(interval);
+      showFinal();
+    }
+  },1000);
+}
+
+function showFinal(){
+  confetti({ particleCount: 300, spread: 150 });
+  switchSection("final");
+}
+
+function switchSection(id){
+  document.querySelectorAll(".section").forEach(sec=>sec.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+}
+</script>
+</body>
+</html>
